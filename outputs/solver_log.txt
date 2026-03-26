@@ -1,0 +1,6 @@
+Estado del solver: ok
+Condición de terminación: optimal
+Distancia total óptima (m): 33478.77
+Distancia total óptima (km): 33.48
+Ruta óptima:
+Bodega - Corferias -> Universidad Compensar -> Éxito Chapinero -> Movistar Arena -> Salitre Mágico -> Tintal Plaza -> Primavera Plaza -> Hayuelos -> Bodega - Corferias

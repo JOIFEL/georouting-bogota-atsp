@@ -1,0 +1,6 @@
+Resumen de resultados
+---------------------
+Cantidad de puntos: 8
+Distancia total óptima: 33.48 km
+Ruta final:
+Bodega - Corferias -> Universidad Compensar -> Éxito Chapinero -> Movistar Arena -> Salitre Mágico -> Tintal Plaza -> Primavera Plaza -> Hayuelos -> Bodega - Corferias
